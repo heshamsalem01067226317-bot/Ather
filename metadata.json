@@ -1,0 +1,6 @@
+{
+  "name": "أثر — صدقة جارية",
+  "description": "القرآن الكريم كاملاً بدون إنترنت، أذكار الصباح والمساء، السبحة الإلكترونية، الورد اليومي وختمة رمضان، ومواقيت الصلاة — صدقة جارية بتصميم هشام محمد علي سالم.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
